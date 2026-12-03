@@ -1,0 +1,27 @@
+[
+  {
+    "countryId": "KR",
+    "referenceDate": "2026-10-16",
+    "price": 23000,
+    "currency": "KRW",
+    "productGrade": "A",
+    "sample": null,
+    "stores": 0,
+    "cities": 0,
+    "basis": "official-menu",
+    "observationIds": [
+      "kr-20261016-official"
+    ],
+    "sources": [
+      "https://bbq.co.kr/products/3003"
+    ],
+    "priceKRW": 23000,
+    "priceIndex": 100,
+    "impliedExchangeRate": 1,
+    "exchangeRateGap": 0,
+    "exchangeRate": 1,
+    "fxDate": "2026-10-16",
+    "verificationStatus": "VERIFIED",
+    "calculation": "price * KRW per LCU / Korea price * 100"
+  }
+]

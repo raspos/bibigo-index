@@ -1,0 +1,488 @@
+[
+  {
+    "date": "2026-07-01",
+    "iso_a3": "ARG",
+    "currency_code": "ARS",
+    "name": "Argentina",
+    "local_price": 8700.0,
+    "dollar_ex": 1472.98605,
+    "dollar_price": 5.90636958170785
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "AUS",
+    "currency_code": "AUD",
+    "name": "Australia",
+    "local_price": 8.5,
+    "dollar_ex": 1.42867347667691,
+    "dollar_price": 5.94957499999998
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "AZE",
+    "currency_code": "AZN",
+    "name": "Azerbaijan",
+    "local_price": 7.25,
+    "dollar_ex": 1.7,
+    "dollar_price": 4.26470588235294
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "BHR",
+    "currency_code": "BHD",
+    "name": "Bahrain",
+    "local_price": 1.8,
+    "dollar_ex": 0.37705,
+    "dollar_price": 4.77390266542899
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "BRA",
+    "currency_code": "BRL",
+    "name": "Brazil",
+    "local_price": 23.9,
+    "dollar_ex": 5.07935,
+    "dollar_price": 4.70532646893796
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "GBR",
+    "currency_code": "GBP",
+    "name": "Britain",
+    "local_price": 5.49,
+    "dollar_ex": 0.74187,
+    "dollar_price": 7.40021836709936
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "CAN",
+    "currency_code": "CAD",
+    "name": "Canada",
+    "local_price": 8.17,
+    "dollar_ex": 1.40515,
+    "dollar_price": 5.81432587268263
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "CHL",
+    "currency_code": "CLP",
+    "name": "Chile",
+    "local_price": 4990.0,
+    "dollar_ex": 922.715,
+    "dollar_price": 5.40795370184727
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "CHN",
+    "currency_code": "CNY",
+    "name": "China",
+    "local_price": 26.5,
+    "dollar_ex": 6.7708,
+    "dollar_price": 3.91386542210669
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "COL",
+    "currency_code": "COP",
+    "name": "Colombia",
+    "local_price": 25900.0,
+    "dollar_ex": 3236.28,
+    "dollar_price": 8.0030158082737
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "CRI",
+    "currency_code": "CRC",
+    "name": "Costa Rica",
+    "local_price": 3150.0,
+    "dollar_ex": 450.28,
+    "dollar_price": 6.99564715288265
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "CZE",
+    "currency_code": "CZK",
+    "name": "Czech Republic",
+    "local_price": 115.0,
+    "dollar_ex": 21.1625,
+    "dollar_price": 5.4341405788541
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "DNK",
+    "currency_code": "DKK",
+    "name": "Denmark",
+    "local_price": 46.0,
+    "dollar_ex": 6.5366,
+    "dollar_price": 7.03729767769177
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "EGY",
+    "currency_code": "EGP",
+    "name": "Egypt",
+    "local_price": 145.0,
+    "dollar_ex": 50.53,
+    "dollar_price": 2.86958242628142
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "EUZ",
+    "currency_code": "EUR",
+    "name": "Euro area",
+    "local_price": 6.19,
+    "dollar_ex": 0.87439,
+    "dollar_price": 7.07922094259998
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "GTM",
+    "currency_code": "GTQ",
+    "name": "Guatemala",
+    "local_price": 34.0,
+    "dollar_ex": 7.6199,
+    "dollar_price": 4.46200081365897
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "HND",
+    "currency_code": "HNL",
+    "name": "Honduras",
+    "local_price": 139.0,
+    "dollar_ex": 26.77,
+    "dollar_price": 5.19237952932387
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "HKG",
+    "currency_code": "HKD",
+    "name": "Hong Kong",
+    "local_price": 25.5,
+    "dollar_ex": 7.83895,
+    "dollar_price": 3.2529866882682
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "HUN",
+    "currency_code": "HUF",
+    "name": "Hungary",
+    "local_price": 1660.0,
+    "dollar_ex": 313.352,
+    "dollar_price": 5.29755674130052
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "IND",
+    "currency_code": "INR",
+    "name": "India",
+    "local_price": 236.25,
+    "dollar_ex": 96.26375,
+    "dollar_price": 2.45419485528041
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "IDN",
+    "currency_code": "IDR",
+    "name": "Indonesia",
+    "local_price": 43000.0,
+    "dollar_ex": 18065.0,
+    "dollar_price": 2.38029338499862
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "ISR",
+    "currency_code": "ILS",
+    "name": "Israel",
+    "local_price": 23.0,
+    "dollar_ex": 2.9993,
+    "dollar_price": 7.66845597306038
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "JPN",
+    "currency_code": "JPY",
+    "name": "Japan",
+    "local_price": 500.0,
+    "dollar_ex": 162.135,
+    "dollar_price": 3.08384987818793
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "JOR",
+    "currency_code": "JOD",
+    "name": "Jordan",
+    "local_price": 2.5,
+    "dollar_ex": 0.709,
+    "dollar_price": 3.52609308885755
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "KWT",
+    "currency_code": "KWD",
+    "name": "Kuwait",
+    "local_price": 1.4,
+    "dollar_ex": 0.3095,
+    "dollar_price": 4.52342487883683
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "LBN",
+    "currency_code": "LBP",
+    "name": "Lebanon",
+    "local_price": 480000.0,
+    "dollar_ex": 89550.0,
+    "dollar_price": 5.36013400335008
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "MYS",
+    "currency_code": "MYR",
+    "name": "Malaysia",
+    "local_price": 14.55,
+    "dollar_ex": 4.078,
+    "dollar_price": 3.56792545365375
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "MEX",
+    "currency_code": "MXN",
+    "name": "Mexico",
+    "local_price": 109.0,
+    "dollar_ex": 17.386,
+    "dollar_price": 6.26941217071207
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "MDA",
+    "currency_code": "MDL",
+    "name": "Moldova",
+    "local_price": 80.0,
+    "dollar_ex": 17.55,
+    "dollar_price": 4.55840455840456
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "NZL",
+    "currency_code": "NZD",
+    "name": "New Zealand",
+    "local_price": 8.8,
+    "dollar_ex": 1.71335560695622,
+    "dollar_price": 5.13612000000001
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "NIC",
+    "currency_code": "NIO",
+    "name": "Nicaragua",
+    "local_price": 187.0,
+    "dollar_ex": 36.6243,
+    "dollar_price": 5.10589963494183
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "NOR",
+    "currency_code": "NOK",
+    "name": "Norway",
+    "local_price": 78.0,
+    "dollar_ex": 9.68565,
+    "dollar_price": 8.05315079524864
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "OMN",
+    "currency_code": "OMR",
+    "name": "Oman",
+    "local_price": 1.53,
+    "dollar_ex": 0.38505,
+    "dollar_price": 3.97350993377483
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "PAK",
+    "currency_code": "PKR",
+    "name": "Pakistan",
+    "local_price": 1080.0,
+    "dollar_ex": 277.925,
+    "dollar_price": 3.88594045156067
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "PER",
+    "currency_code": "PEN",
+    "name": "Peru",
+    "local_price": 16.9,
+    "dollar_ex": 3.3857,
+    "dollar_price": 4.99158224296305
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "PHL",
+    "currency_code": "PHP",
+    "name": "Philippines",
+    "local_price": 169.0,
+    "dollar_ex": 61.685,
+    "dollar_price": 2.73972602739726
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "POL",
+    "currency_code": "PLN",
+    "name": "Poland",
+    "local_price": 23.5,
+    "dollar_ex": 3.77915,
+    "dollar_price": 6.21832951854253
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "QAT",
+    "currency_code": "QAR",
+    "name": "Qatar",
+    "local_price": 18.0,
+    "dollar_ex": 3.641,
+    "dollar_price": 4.94369678659709
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "ROU",
+    "currency_code": "RON",
+    "name": "Romania",
+    "local_price": 18.35,
+    "dollar_ex": 4.58165,
+    "dollar_price": 4.00510733032859
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "SAU",
+    "currency_code": "SAR",
+    "name": "Saudi Arabia",
+    "local_price": 19.0,
+    "dollar_ex": 3.755,
+    "dollar_price": 5.05992010652463
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "SGP",
+    "currency_code": "SGD",
+    "name": "Singapore",
+    "local_price": 7.45,
+    "dollar_ex": 1.29005,
+    "dollar_price": 5.77496996240456
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "ZAF",
+    "currency_code": "ZAR",
+    "name": "South Africa",
+    "local_price": 56.9,
+    "dollar_ex": 16.325,
+    "dollar_price": 3.4854517611026
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "KOR",
+    "currency_code": "KRW",
+    "name": "South Korea",
+    "local_price": 5700.0,
+    "dollar_ex": 1485.9,
+    "dollar_price": 3.83605895416919
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "SWE",
+    "currency_code": "SEK",
+    "name": "Sweden",
+    "local_price": 69.0,
+    "dollar_ex": 9.63495,
+    "dollar_price": 7.16142792645525
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "CHE",
+    "currency_code": "CHF",
+    "name": "Switzerland",
+    "local_price": 7.3,
+    "dollar_ex": 0.80735,
+    "dollar_price": 9.0419272929956
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "TWN",
+    "currency_code": "TWD",
+    "name": "Taiwan",
+    "local_price": 78.0,
+    "dollar_ex": 32.1875,
+    "dollar_price": 2.42330097087379
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "THA",
+    "currency_code": "THB",
+    "name": "Thailand",
+    "local_price": 135.0,
+    "dollar_ex": 33.62,
+    "dollar_price": 4.01546698393813
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "TUR",
+    "currency_code": "TRY",
+    "name": "Turkey",
+    "local_price": 325.0,
+    "dollar_ex": 47.0275,
+    "dollar_price": 6.91085003455425
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "UKR",
+    "currency_code": "UAH",
+    "name": "Ukraine",
+    "local_price": 149.0,
+    "dollar_ex": 44.6702,
+    "dollar_price": 3.33555703802535
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "ARE",
+    "currency_code": "AED",
+    "name": "United Arab Emirates",
+    "local_price": 19.0,
+    "dollar_ex": 3.67285,
+    "dollar_price": 5.17309446342758
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "USA",
+    "currency_code": "USD",
+    "name": "United States",
+    "local_price": 6.22,
+    "dollar_ex": 1.0,
+    "dollar_price": 6.22
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "URY",
+    "currency_code": "UYU",
+    "name": "Uruguay",
+    "local_price": 359.0,
+    "dollar_ex": 40.165,
+    "dollar_price": 8.9381302128719
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "VEN",
+    "currency_code": "VES",
+    "name": "Venezuela",
+    "local_price": 3267.0,
+    "dollar_ex": 724.8398,
+    "dollar_price": 4.50720283295702
+  },
+  {
+    "date": "2026-07-01",
+    "iso_a3": "VNM",
+    "currency_code": "VND",
+    "name": "Vietnam",
+    "local_price": 76000.0,
+    "dollar_ex": 26255.5,
+    "dollar_price": 2.89463160099789
+  }
+]

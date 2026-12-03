@@ -1,0 +1,814 @@
+{
+  "referenceDate": "2026-10-16",
+  "targetCountries": 57,
+  "targetDefinition": "해외 진출국 57개는 조사 목표. 현재 영업 검증 완료 국가 수를 뜻하지 않습니다.",
+  "countries": [
+    {
+      "id": "KR",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "nameKo": "한국",
+      "nameEn": "South Korea",
+      "currencyCode": "KRW",
+      "lon": 127,
+      "lat": 36,
+      "bbqPresenceStatus": "공식 현지 사이트 확인"
+    },
+    {
+      "id": "US",
+      "iso2": "US",
+      "iso3": "USA",
+      "nameKo": "미국",
+      "nameEn": "United States",
+      "currencyCode": "USD",
+      "lon": -100,
+      "lat": 39,
+      "bbqPresenceStatus": "공식 현지 사이트 확인"
+    },
+    {
+      "id": "CA",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "nameKo": "캐나다",
+      "nameEn": "Canada",
+      "currencyCode": "CAD",
+      "lon": -106,
+      "lat": 57,
+      "bbqPresenceStatus": "공식 현지 사이트 확인"
+    },
+    {
+      "id": "JP",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "nameKo": "일본",
+      "nameEn": "Japan",
+      "currencyCode": "JPY",
+      "lon": 138,
+      "lat": 37,
+      "bbqPresenceStatus": "공식 현지 사이트 확인"
+    },
+    {
+      "id": "PH",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "nameKo": "필리핀",
+      "nameEn": "Philippines",
+      "currencyCode": "PHP",
+      "lon": 122,
+      "lat": 12,
+      "bbqPresenceStatus": "공식 현지 사이트 확인"
+    },
+    {
+      "id": "CN",
+      "iso2": "CN",
+      "iso3": "CHN",
+      "nameKo": "중국",
+      "nameEn": "China",
+      "currencyCode": "CNY",
+      "lon": 104,
+      "lat": 35,
+      "bbqPresenceStatus": "운영 미확인"
+    },
+    {
+      "id": "TW",
+      "iso2": "TW",
+      "iso3": "TWN",
+      "nameKo": "대만",
+      "nameEn": "Taiwan",
+      "currencyCode": "TWD",
+      "lon": 121,
+      "lat": 24,
+      "bbqPresenceStatus": "운영 미확인"
+    },
+    {
+      "id": "HK",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "nameKo": "홍콩",
+      "nameEn": "Hong Kong",
+      "currencyCode": "HKD",
+      "lon": 114,
+      "lat": 22,
+      "bbqPresenceStatus": "운영 미확인"
+    },
+    {
+      "id": "VN",
+      "iso2": "VN",
+      "iso3": "VNM",
+      "nameKo": "베트남",
+      "nameEn": "Vietnam",
+      "currencyCode": "VND",
+      "lon": 108,
+      "lat": 16,
+      "bbqPresenceStatus": "운영 미확인"
+    },
+    {
+      "id": "SG",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "nameKo": "싱가포르",
+      "nameEn": "Singapore",
+      "currencyCode": "SGD",
+      "lon": 104,
+      "lat": 1,
+      "bbqPresenceStatus": "운영 미확인"
+    },
+    {
+      "id": "MY",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "nameKo": "말레이시아",
+      "nameEn": "Malaysia",
+      "currencyCode": "MYR",
+      "lon": 102,
+      "lat": 4,
+      "bbqPresenceStatus": "운영 미확인"
+    },
+    {
+      "id": "ID",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "nameKo": "인도네시아",
+      "nameEn": "Indonesia",
+      "currencyCode": "IDR",
+      "lon": 118,
+      "lat": -3,
+      "bbqPresenceStatus": "운영 미확인"
+    },
+    {
+      "id": "TH",
+      "iso2": "TH",
+      "iso3": "THA",
+      "nameKo": "태국",
+      "nameEn": "Thailand",
+      "currencyCode": "THB",
+      "lon": 101,
+      "lat": 15,
+      "bbqPresenceStatus": "운영 미확인"
+    },
+    {
+      "id": "AU",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "nameKo": "호주",
+      "nameEn": "Australia",
+      "currencyCode": "AUD",
+      "lon": 134,
+      "lat": -25,
+      "bbqPresenceStatus": "운영 미확인"
+    },
+    {
+      "id": "NZ",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "nameKo": "뉴질랜드",
+      "nameEn": "New Zealand",
+      "currencyCode": "NZD",
+      "lon": 173,
+      "lat": -41,
+      "bbqPresenceStatus": "운영 미확인"
+    }
+  ],
+  "observations": [
+    {
+      "observedAt": "2026-10-16",
+      "verifiedAt": "2026-10-16",
+      "priceEffectiveDate": null,
+      "validThrough": null,
+      "taxIncluded": true,
+      "purchaseChannel": "pickup",
+      "boneIn": true,
+      "portionType": "whole",
+      "pieces": null,
+      "weightGrams": null,
+      "storeId": null,
+      "city": null,
+      "isStartingPrice": false,
+      "currentConfirmed": true,
+      "vat": null,
+      "salesTax": null,
+      "id": "kr-20261016-official",
+      "countryId": "KR",
+      "price": 23000,
+      "currency": "KRW",
+      "localName": "황금올리브치킨™",
+      "productGrade": "A",
+      "verificationStatus": "VERIFIED",
+      "sourceUrl": "https://bbq.co.kr/products/3003",
+      "sourceType": "공식 상품 페이지",
+      "rawEvidenceReference": "data/raw/research.json#kr",
+      "notes": "공식 기본 한마리 옵션 +0원. 조리 전 951~1050g 이상. 공식 메뉴 기준가격이며 매장 실측 표본은 0곳. 제주·도서지역 추가금 별도."
+    },
+    {
+      "observedAt": "2026-10-16",
+      "verifiedAt": null,
+      "priceEffectiveDate": null,
+      "validThrough": null,
+      "taxIncluded": null,
+      "purchaseChannel": "unknown",
+      "boneIn": null,
+      "portionType": "whole",
+      "pieces": null,
+      "weightGrams": null,
+      "storeId": null,
+      "city": null,
+      "isStartingPrice": false,
+      "currentConfirmed": false,
+      "vat": null,
+      "salesTax": null,
+      "id": "ph-20261016-review",
+      "countryId": "PH",
+      "price": 999,
+      "currency": "PHP",
+      "localName": "Golden Fried Chicken — Whole",
+      "productGrade": "D",
+      "verificationStatus": "REVIEW",
+      "sourceUrl": "https://bbqchicken.limetray.com/menu",
+      "sourceType": "현지 온라인 메뉴",
+      "rawEvidenceReference": "data/raw/research.json#ph",
+      "notes": "Whole 가격 확인. 현지 공식 사이트와 주문 시스템의 연결, 뼈·세금·포장가격·적용일·매장 확인 대기. 지수 계산 제외."
+    },
+    {
+      "observedAt": "2026-10-16",
+      "verifiedAt": null,
+      "priceEffectiveDate": "2025-02-13",
+      "validThrough": null,
+      "taxIncluded": true,
+      "purchaseChannel": "unknown",
+      "boneIn": true,
+      "portionType": "whole",
+      "pieces": null,
+      "weightGrams": null,
+      "storeId": null,
+      "city": null,
+      "isStartingPrice": false,
+      "currentConfirmed": false,
+      "vat": null,
+      "salesTax": null,
+      "id": "jp-20250213-historical",
+      "countryId": "JP",
+      "price": 2980,
+      "currency": "JPY",
+      "localName": "黄金フライドチキン 骨付き フルサイズ",
+      "productGrade": "B",
+      "verificationStatus": "HISTORICAL",
+      "sourceUrl": "https://bbq-olivechickencafe.jp/topic/20250130/",
+      "sourceType": "공식 출시 발표",
+      "rawEvidenceReference": "data/raw/research.json#jp",
+      "notes": "2025년 1월 30일 발표, 2월 13일 출시. 한 마리 분량 명시. 현재 적용 여부 미확인. 역사적 발표가격으로만 보관."
+    },
+    {
+      "observedAt": "2026-10-16",
+      "verifiedAt": null,
+      "priceEffectiveDate": null,
+      "validThrough": null,
+      "taxIncluded": null,
+      "purchaseChannel": "unknown",
+      "boneIn": null,
+      "portionType": "whole",
+      "pieces": null,
+      "weightGrams": null,
+      "storeId": null,
+      "city": "Irvine",
+      "isStartingPrice": true,
+      "currentConfirmed": false,
+      "vat": null,
+      "salesTax": null,
+      "id": "us-20261016-review",
+      "countryId": "US",
+      "price": 16.99,
+      "currency": "USD",
+      "localName": "Golden Original Whole Chicken",
+      "productGrade": "D",
+      "verificationStatus": "REVIEW",
+      "sourceUrl": "https://order.bbqchicken.com/store/1563406",
+      "sourceType": "공식 주문 시스템",
+      "rawEvidenceReference": "data/raw/research.json#us",
+      "notes": "Northpark (Irvine), 3901 Irvine Blvd. $16.99+ 최저가. 정확한 Whole 최종 옵션 가격 미확인. 순위·계산 제외."
+    },
+    {
+      "observedAt": "2026-10-17",
+      "verifiedAt": null,
+      "priceEffectiveDate": null,
+      "validThrough": null,
+      "purchaseChannel": "unknown",
+      "currentConfirmed": false,
+      "isStartingPrice": false,
+      "verificationStatus": "REVIEW",
+      "weightGrams": null,
+      "pieces": null,
+      "city": null,
+      "storeId": null,
+      "vat": null,
+      "salesTax": null,
+      "rawEvidenceReference": "data/raw/research-2026-10-17.json",
+      "id": "jp-20261017-review",
+      "countryId": "JP",
+      "price": 3080,
+      "currency": "JPY",
+      "localName": "骨つき黄金フライドチキン フルサイズ",
+      "productGrade": "B",
+      "sourceUrl": "https://bbq-olivechickencafe.jp/prd/wp/wp-content/themes/olive-chicken-cafe/assets/pdf/260422_menu_ja.pdf",
+      "sourceType": "공식 메뉴 PDF",
+      "taxIncluded": true,
+      "boneIn": true,
+      "portionType": "whole",
+      "notes": "2026년 4월 메뉴 PDF 텍스트에서 풀사이즈 3,080엔(세금 포함), 한 마리 설명 확인. 2026-10-16 적용 여부 및 포장가격·현행 메뉴 연결·시각 대조 검증 대기. 기준일 이후 조사로 최초 지수 제외."
+    },
+    {
+      "observedAt": "2026-10-17",
+      "verifiedAt": null,
+      "priceEffectiveDate": null,
+      "validThrough": null,
+      "purchaseChannel": "unknown",
+      "currentConfirmed": false,
+      "isStartingPrice": false,
+      "verificationStatus": "REVIEW",
+      "weightGrams": null,
+      "pieces": 16,
+      "city": "Torrance",
+      "storeId": "us-torrance-hmart",
+      "vat": null,
+      "salesTax": null,
+      "rawEvidenceReference": "data/raw/research-2026-10-17.json",
+      "id": "us-torrance-20261017-review",
+      "countryId": "US",
+      "price": 31.99,
+      "currency": "USD",
+      "localName": "Golden Original Whole Chicken - Whole (16pcs)",
+      "productGrade": "B",
+      "sourceUrl": "https://order.bbqchicken.com/store/bb-q-chicken-h-mart-torrance-ca-24528278",
+      "sourceType": "공식 주문 시스템",
+      "taxIncluded": null,
+      "boneIn": true,
+      "portionType": "whole",
+      "notes": "공식 주문 페이지에서 Whole (16pcs) $31.99 표시 확인. 최저가가 아닌 규격 지정 메뉴. 주문 채널·세금·기준일 유효성과 현재 최종 옵션 재검증 전 공식 비교 제외."
+    }
+  ],
+  "exchangeRates": [
+    {
+      "date": "2026-10-15",
+      "currency": "USD",
+      "krwPerLocalUnit": 1345.8957887223412,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "JPY",
+      "krwPerLocalUnit": 8.51959787642607,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "CZK",
+      "krwPerLocalUnit": 61.94226583993758,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "DKK",
+      "krwPerLocalUnit": 201.80334448160536,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "GBP",
+      "krwPerLocalUnit": 1782.8625457983692,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "HUF",
+      "krwPerLocalUnit": 4.148734873487348,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "PLN",
+      "krwPerLocalUnit": 345.1899313501144,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "RON",
+      "krwPerLocalUnit": 282.82055608676905,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "SEK",
+      "krwPerLocalUnit": 134.96890797655794,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "CHF",
+      "krwPerLocalUnit": 1621.149919398173,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "ISK",
+      "krwPerLocalUnit": 11.059237536656891,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "NOK",
+      "krwPerLocalUnit": 141.61472024033046,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "TRY",
+      "krwPerLocalUnit": 27.235124297447246,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "AUD",
+      "krwPerLocalUnit": 930.1270193612037,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "BRL",
+      "krwPerLocalUnit": 266.1444273893329,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "CAD",
+      "krwPerLocalUnit": 947.3591659863091,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "CNY",
+      "krwPerLocalUnit": 201.14944061445735,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "HKD",
+      "krwPerLocalUnit": 171.50978363444113,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "IDR",
+      "krwPerLocalUnit": 0.07500304540764957,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "ILS",
+      "krwPerLocalUnit": 433.8577468434525,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "INR",
+      "krwPerLocalUnit": 14.158707274584009,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "KRW",
+      "krwPerLocalUnit": 1,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "MXN",
+      "krwPerLocalUnit": 72.66421318329833,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "MYR",
+      "krwPerLocalUnit": 329.6719627597963,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "NZD",
+      "krwPerLocalUnit": 753.7877273635819,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "PHP",
+      "krwPerLocalUnit": 21.338463497093066,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "SGD",
+      "krwPerLocalUnit": 1049.0854718686974,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "THB",
+      "krwPerLocalUnit": 40.127686741859975,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-15",
+      "currency": "ZAR",
+      "krwPerLocalUnit": 81.28943950767639,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-16T13:22:51.657Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "USD",
+      "krwPerLocalUnit": 1332.098107171421,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "JPY",
+      "krwPerLocalUnit": 8.429929141828817,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "CZK",
+      "krwPerLocalUnit": 61.62932204086667,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "DKK",
+      "krwPerLocalUnit": 200.5418205169369,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "GBP",
+      "krwPerLocalUnit": 1776.39390887006,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "HUF",
+      "krwPerLocalUnit": 4.128594249201278,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "PLN",
+      "krwPerLocalUnit": 343.0228832951945,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "RON",
+      "krwPerLocalUnit": 281.1873944850872,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "SEK",
+      "krwPerLocalUnit": 134.5006729475101,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "CHF",
+      "krwPerLocalUnit": 1616.7062122519412,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "ISK",
+      "krwPerLocalUnit": 11.005947136563877,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "NOK",
+      "krwPerLocalUnit": 141.09657379518072,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "TRY",
+      "krwPerLocalUnit": 26.896369821720782,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "AUD",
+      "krwPerLocalUnit": 926.9742130975203,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "BRL",
+      "krwPerLocalUnit": 262.07843068692415,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "CAD",
+      "krwPerLocalUnit": 940.7028553498589,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "CNY",
+      "krwPerLocalUnit": 199.2304625199362,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "HKD",
+      "krwPerLocalUnit": 169.73255129308393,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "IDR",
+      "krwPerLocalUnit": 0.07387823135018344,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "ILS",
+      "krwPerLocalUnit": 430.4778588248808,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "INR",
+      "krwPerLocalUnit": 14.027268303638268,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "KRW",
+      "krwPerLocalUnit": 1,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "MXN",
+      "krwPerLocalUnit": 72.4610989457198,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "MYR",
+      "krwPerLocalUnit": 326.37549260815604,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "NZD",
+      "krwPerLocalUnit": 754.4845983491041,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "PHP",
+      "krwPerLocalUnit": 21.15512715571989,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "SGD",
+      "krwPerLocalUnit": 1041.3407433136506,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "THB",
+      "krwPerLocalUnit": 39.86516674644966,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    },
+    {
+      "date": "2026-10-16",
+      "currency": "ZAR",
+      "krwPerLocalUnit": 81.0582382523117,
+      "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "retrievedAt": "2026-10-17T00:19:23.801Z"
+    }
+  ],
+  "wages": [],
+  "incomes": [],
+  "sources": [
+    {
+      "id": "kr",
+      "publisher": "제너시스BBQ",
+      "title": "황금올리브치킨 상품·한마리 옵션",
+      "url": "https://bbq.co.kr/products/3003",
+      "publicationDate": null,
+      "accessedAt": "2026-10-16",
+      "license": "가격 사실과 최소 발췌만 보관; 제품 사진 미사용"
+    },
+    {
+      "id": "ph",
+      "publisher": "BB.Q Chicken / Limetray",
+      "title": "필리핀 메뉴",
+      "url": "https://bbqchicken.limetray.com/menu",
+      "publicationDate": null,
+      "accessedAt": "2026-10-16",
+      "license": "원문 링크 및 최소 발췌"
+    },
+    {
+      "id": "jp",
+      "publisher": "bb.qオリーブチキンカフェ",
+      "title": "2025년 신메뉴 출시",
+      "url": "https://bbq-olivechickencafe.jp/topic/20250130/",
+      "publicationDate": "2025-01-30",
+      "accessedAt": "2026-10-16",
+      "license": "원문 링크 및 최소 발췌"
+    },
+    {
+      "id": "us",
+      "publisher": "bb.q Chicken",
+      "title": "Northpark Irvine 주문 메뉴",
+      "url": "https://order.bbqchicken.com/store/1563406",
+      "publicationDate": null,
+      "accessedAt": "2026-10-16",
+      "license": "원문 링크 및 최소 발췌"
+    },
+    {
+      "id": "ca",
+      "publisher": "BBQ Chicken Canada",
+      "title": "공식 메뉴: 가격 미표시",
+      "url": "https://bbqchickenca.com/menu/",
+      "publicationDate": null,
+      "accessedAt": "2026-10-16",
+      "license": "링크"
+    },
+    {
+      "id": "fx",
+      "publisher": "ECB",
+      "title": "Euro foreign exchange reference rates",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "accessedAt": "2026-10-16",
+      "publicationDate": null,
+      "license": "ECB 재이용 정책 확인 필요"
+    }
+  ]
+}

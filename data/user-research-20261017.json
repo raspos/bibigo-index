@@ -1,0 +1,29 @@
+{
+  "id":"user-research-20261017",
+  "status":"USER_SUBMITTED_SUMMARY",
+  "receivedOn":"2026-10-17",
+  "researchDateReported":"2026-10-17",
+  "fxDateReported":"2026-10-16",
+  "baseKoreaPriceReported":23000,
+  "countriesReported":6,
+  "observationsReported":16,
+  "rawObservationsReceived":0,
+  "rawFilesReceived":false,
+  "source":"사용자가 이 대화에서 제공한 조사 요약. 원본 파일·개별 출처 URL은 아직 미수신.",
+  "fxMethodReported":"ECB 유로 기준 교차환율, TWD는 별도 시장환율. 정확한 통화별 환율·출처·시각은 원본 파일 수신 후 검증.",
+  "rows":[
+    {"countryId":"JP","country":"일본","menu":"황금프라이드치킨 풀사이즈","localPrice":3080,"currency":"JPY","reportedPriceKRW":25964,"reportedIndex":112.9,"status":"REVIEW","sourceUrl":null,"priceEffectiveDate":null,"notes":"사용자 보고: 2026년 4월 공식 메뉴 표시가격. 10월 현행성·규격 재검증 필요. 기존 2,980엔 과거 관측과 별도."},
+    {"countryId":"KR","country":"한국","menu":"황금올리브치킨 한 마리","localPrice":23000,"currency":"KRW","reportedPriceKRW":23000,"reportedIndex":100.0,"status":"REVIEW","sourceUrl":null,"priceEffectiveDate":null,"notes":"사용자 제공 요약의 한국 기준. 기존 공식 검증 관측을 덮어쓰지 않음."},
+    {"countryId":"PH","country":"필리핀","menu":"Golden Fried Chicken Whole","localPrice":999,"currency":"PHP","reportedPriceKRW":21134,"reportedIndex":91.9,"status":"REVIEW","sourceUrl":null,"priceEffectiveDate":null,"notes":"브랜드 온라인 메뉴 표시가격이라는 사용자 보고. 매장·시점·세금·포장 조건 재검증 필요."},
+    {"countryId":"TW","country":"대만","menu":"황금프라이드치킨 한 마리","localPrice":499,"currency":"TWD","reportedPriceKRW":20527,"reportedIndex":89.2,"status":"REVIEW","sourceUrl":null,"priceEffectiveDate":null,"notes":"사용자 보고 가격. TWD 시장환율의 정확한 출처·기준시각, 상품 구성 재검증 필요."}
+  ],
+  "philippinesReportedPrices":[
+    {"label":"브랜드 온라인 메뉴","price":999,"currency":"PHP","channel":"미확인","pricePeriod":null,"status":"REVIEW","sourceUrl":null},
+    {"label":"SM City North EDSA 매장 정보","price":1079,"currency":"PHP","channel":"미확인","pricePeriod":"2026-07","status":"REVIEW","sourceUrl":null},
+    {"label":"Newport Mall 배달 플랫폼","price":1189,"currency":"PHP","channel":"delivery","pricePeriod":null,"status":"REVIEW","sourceUrl":null}
+  ],
+  "excludedCountries":[
+    {"countryId":"US","reason":"시작가격만 확인된 주문 페이지, 정확한 Whole 옵션 최종가 미확인. 과거26달러는 현행 지수 제외."},
+    {"countryId":"CA","reason":"반 마리 가격만 확보했다는 사용자 보고. 두 배로 한 마리 판매가를 생성하지 않음."}
+  ]
+}

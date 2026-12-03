@@ -1,0 +1,21 @@
+{
+  "importedAt": "2026-10-17T05:34:15.088Z",
+  "sourceDescription": "사용자 지정 mandu_bigmac_patch 원본. 로컬 보관 공식 이코노미스트 CSV와 가격·환율 대조.",
+  "bigmacMatchedRows": 54,
+  "manduObservations": 5,
+  "manduCountries": 4,
+  "mapFeatures": 175,
+  "verificationStatus": "PATCH_PROVIDED_SOURCE_LINKED",
+  "note": "판매처 URL과 패치 수집일을 보존. 이번 통합 작업에서 소매가격을 독립 재수집한 것은 아님.",
+  "currentResearch": {
+    "checked_date": "2026-10-17",
+    "countries": 36,
+    "observations": 45,
+    "manduB": 11,
+    "manduIncludingC": 25,
+    "pairedB": 8,
+    "pairedIncludingC": 15,
+    "research_log": "/data/mandu-bigmac/research-log.json",
+    "map_note": "Natural Earth -99 중 Norway/France는 이름에 근거해 NOR/FRA로 정규화"
+  }
+}
