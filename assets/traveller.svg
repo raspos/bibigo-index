@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" fill="none" stroke="#142a53" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <clipPath id="earth"><circle cx="240" cy="407" r="224"/></clipPath>
+    <pattern id="shade" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r=".9" fill="#142a53" stroke="none"/>
+    </pattern>
+    <path id="spark" d="M0-14Q2-2 12 0Q2 2 0 14Q-2 2-12 0Q-2-2 0-14Z"/>
+  </defs>
+
+  <path d="M12 117C17 89 58 61 91 71C116 80 104 100 86 87C58 67 105 20 173 41S313 90 392 39" stroke="#254fde" stroke-width="2.6" stroke-dasharray="5 7"/>
+  <g transform="translate(426 29) rotate(-27)" stroke-width="2.6">
+    <path fill="#254fde" d="M-22-3L-28-15H-21L-11-5H-4L-14-24H-5L12-5H24Q33-5 33 0T24 5H12L-6 24H-14L-4 5H-13L-23 13H-29L-22 2Z"/>
+    <path d="M-13 0H26" stroke="#fffdf5" stroke-width="2.4"/>
+  </g>
+  <g stroke-width="2.4">
+    <use href="#spark" transform="translate(58 43) scale(1.1)" fill="#ffcc4a"/>
+    <use href="#spark" transform="translate(436 126) scale(1.12)" fill="#ffcc4a"/>
+    <use href="#spark" transform="translate(337 24) scale(.64)" fill="#ff5d3c"/>
+    <use href="#spark" transform="translate(42 201) scale(.7)" fill="#ff5d3c"/>
+    <path d="M120 15l8 8m9-15 2 11m-27 10 11 2M385 156l-8 10m23 1-14 5" stroke-width="3.5"/>
+  </g>
+
+  <!-- A fragment of a globe below the traveller's feet. -->
+  <g clip-path="url(#earth)">
+    <circle cx="240" cy="407" r="224" fill="#254fde"/>
+    <g stroke="none" fill="#fffdf5">
+      <path d="M124 213l24-15 22-4 15 6-11 6-11 1 1 7 27 2 4 9-8 3-4 16-14 1-6-9-14-3-3-10-23-1Z"/>
+      <path d="M194 195l10-7 21-3-3 8-12 4-6 8-13-3Z"/>
+      <path d="M254 191l25-8 50 7 47 44-22-4-12-8-13 4-6 12-17 1-6-12-21-3-7-9-16 1-8-7 15-6-12-3Z"/>
+      <path d="M240 221l14-1 9 4 14 4 5 9-12 11-46 2-1-15 11-7Z"/>
+      <path d="M212 211l4-4 6 1-3 5-6 2ZM291 233l4 3-2 6-5-3Z"/>
+    </g>
+    <g stroke-width="1.3" opacity=".48">
+      <path d="M83 223Q240 165 397 223M58 255Q240 184 422 255M240 183v65M227 183q-53 15-68 64M253 183q53 15 68 64"/>
+    </g>
+    <circle cx="240" cy="407" r="224" stroke-width="6.5"/>
+  </g>
+
+  <!-- Back arm and travel case. -->
+  <path d="M165 108Q146 75 106 107" stroke-width="9"/>
+  <g transform="translate(94 108) rotate(14)">
+    <path d="M-14 13V4Q-14-1-9-1H10Q15-1 15 4V13" stroke-width="6"/>
+    <rect x="-46" y="12" width="91" height="57" rx="9" fill="#ffcc4a"/>
+    <path fill="#142a53" d="M-45 27Q-31 26-31 13H-38Q-45 13-45 20ZM44 27Q31 26 31 13H37Q44 13 44 20ZM-45 54Q-31 55-31 68H-38Q-45 68-45 61ZM44 54Q31 55 31 68H37Q44 68 44 61Z"/>
+    <path d="M-24 14v53m48-53v53" stroke-width="3"/>
+    <g transform="translate(-7 36) rotate(-26)" stroke-width="1.7">
+      <rect x="-14" y="-10" width="28" height="20" rx="1" fill="#fffdf5"/>
+      <circle cx="7" cy="-4" r="3" fill="#ff5d3c" stroke="none"/>
+      <path d="M-12 8L-4-4 1 3 5 0 12 8Z" fill="#254fde" stroke="none"/>
+    </g>
+    <circle cx="12" cy="50" r="9" fill="#ff5d3c" stroke-width="2"/>
+    <circle cx="12" cy="50" r="5" stroke="#fffdf5" stroke-width="1.8"/>
+    <path fill="#fffdf5" d="M-10-1Q-12-13-3-12Q3-17 11-11L17-8Q23 0 15 1Q13 10 6 7Q1 11-3 6Q-10 8-10-1Z"/>
+    <path d="M-3 6l-1-6m10 7-1-7M15 1l-2-4" stroke-width="2.2"/>
+  </g>
+  <path d="M37 133l-17-5m15 17-25-5m19 17-9-2" stroke-width="3"/>
+
+  <!-- A lifted heel and a forward stride. -->
+  <path d="M213 131Q203 171 169 159M248 131Q278 120 293 160" stroke-width="10"/>
+  <g transform="translate(169 158) rotate(26)">
+    <path d="M4-8L-10-10-14 6 2 8Z" fill="#fffdf5"/>
+    <path d="M-9-9L-5-8M-8 4l4 1" stroke="#254fde" stroke-width="2"/>
+    <path d="M-8-12Q-15-16-22-12L-25 5Q-29 17-17 33Q-11 41-2 38Q5 36 1 27L-7 8Z" fill="#ff5d3c"/>
+    <path d="M-20-13Q-32 16-10 39L-17 41Q-40 20-27-15Z" fill="#fffdf5"/>
+    <path d="M-19 24Q-11 16-3 21L1 29Q3 38-8 38Q-14 35-19 24Z" fill="#fffdf5"/>
+    <path d="M-7 7l-7 3m10 3-7 3" stroke="#fffdf5" stroke-width="2.6"/>
+  </g>
+  <g transform="translate(294 158) rotate(-15)">
+    <path d="M-10-7H8V6H-10Z" fill="#fffdf5"/>
+    <path d="M-8-2H6" stroke="#254fde" stroke-width="2.5"/>
+    <path d="M-12 4Q-4 8 6 3L12-2Q15-4 19 2L27 9Q50 6 52 23V26H-13Q-18 13-12 4Z" fill="#ff5d3c"/>
+    <path d="M28 24Q28 8 39 9Q50 10 52 24Z" fill="#fffdf5"/>
+    <path d="M-16 24H53Q55 30 47 31H-15Z" fill="#fffdf5"/>
+    <path d="M-8 15H1m14-8-5 6m12-2-5 6" stroke="#fffdf5" stroke-width="3.3"/>
+  </g>
+  <path d="M194 170l-11 4m22 1-14 5" stroke-width="2.7"/>
+
+  <!-- The raised hand points to the plane. -->
+  <path d="M310 99Q354 140 371 89" stroke-width="9"/>
+  <g transform="translate(372 85) rotate(23)">
+    <path d="M-9 2Q-24-8-19-17Q-16-20-10-14L-7-27Q-4-41 3-36Q7-33 3-19Q10-23 13-15Q23-15 18-5Q15 3 9 4Z" fill="#fffdf5"/>
+    <path d="M3-19Q-2-9 4-9Q9-7 13-15M8-10Q9-4 14-6M-10-14Q-4-11-5-6" stroke-width="2.4"/>
+    <rect x="-12" y="0" width="24" height="9" rx="4.5" fill="#fffdf5"/>
+  </g>
+
+  <!-- Folding the dumpling wrapper. -->
+  <g transform="rotate(-6 234 92)">
+    <path fill="#ffcc4a" d="M132 106Q135 92 150 84Q150 64 168 63Q172 41 191 45Q202 25 221 33Q235 14 252 30Q273 21 284 43Q303 41 309 64Q326 66 325 87Q339 96 336 110Q323 134 249 140Q158 144 132 106Z"/>
+    <path fill="#fffdf5" d="M139 111Q150 101 155 91Q162 76 177 73Q184 56 200 58Q211 41 226 46Q242 33 255 45Q269 39 277 57Q299 53 301 76Q319 76 318 95L331 114L285 137L206 134Z" stroke="none"/>
+    <path d="M157 92Q166 88 171 76Q174 68 168 63M191 45Q196 54 187 69M221 33Q224 42 215 55M252 30Q247 39 250 49M284 43Q276 48 280 62M309 64Q301 66 302 78M325 87Q320 86 316 94" stroke-width="3"/>
+    <path d="M176 67Q183 63 184 56M199 50Q205 48 209 42M230 36Q236 32 240 35M263 36Q269 36 273 42M289 54Q297 55 299 61" stroke="#fffdf5" stroke-width="2.8"/>
+    <path fill="#fffdf5" d="M132 103Q143 111 165 115Q243 132 336 105Q340 132 271 143Q193 155 143 127Q128 118 132 103Z"/>
+    <path d="M137 113Q219 149 332 112Q309 143 220 144Q157 142 137 113Z" fill="url(#shade)" stroke="none"/>
+    <path d="M146 111Q163 105 168 89M323 108l-8-8" stroke-width="2.7"/>
+    <g fill="#142a53" stroke="none">
+      <ellipse cx="229" cy="81" rx="6.5" ry="12"/>
+      <ellipse cx="267" cy="80" rx="6.5" ry="12"/>
+      <path d="M221 77l8 3-8 3M259 76l8 3-8 3" fill="#fffdf5"/>
+      <ellipse cx="209" cy="96" rx="10" ry="5" fill="#ff5d3c"/>
+      <ellipse cx="287" cy="93" rx="10" ry="5" fill="#ff5d3c"/>
+    </g>
+    <path d="M219 64q4-5 10-4m33 0q5-3 11 1" stroke-width="2.8"/>
+    <path d="M232 96Q246 101 265 94Q261 113 248 113Q236 112 232 96Z" fill="#142a53" stroke-width="3"/>
+    <path d="M240 107Q248 100 257 107Q250 116 240 107Z" fill="#ff5d3c" stroke="none"/>
+  </g>
+</svg>

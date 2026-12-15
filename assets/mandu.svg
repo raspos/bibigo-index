@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" role="img" aria-label="만두와 지구 일러스트">
+<defs>
+<pattern id="mandu-grid" width="38" height="38" patternUnits="userSpaceOnUse">
+<path d="M38 0H0V38" fill="none" stroke="#cbbd91" stroke-width=".6">
+</path>
+</pattern>
+</defs>
+<circle cx="260" cy="200" r="170" fill="#ebe4cb">
+</circle>
+<circle cx="260" cy="200" r="170" fill="url(#mandu-grid)">
+</circle>
+<ellipse cx="260" cy="200" rx="85" ry="170" fill="none" stroke="#cbbd91">
+</ellipse>
+<ellipse cx="260" cy="200" rx="170" ry="65" fill="none" stroke="#cbbd91">
+</ellipse>
+<path d="M60 300Q240 410 460 140" fill="none" stroke="#a58c4b" stroke-dasharray="5 6">
+</path>
+<g transform="rotate(-12 250 220)">
+<ellipse cx="255" cy="287" rx="146" ry="24" fill="#bab18d" opacity=".25">
+</ellipse>
+<path d="M103 255Q120 115 250 105Q382 120 401 255Q256 345 103 255Z" fill="#f5dd9c" stroke="#9b7b35" stroke-width="4">
+</path>
+<path d="M103 255Q250 290 401 255" fill="none" stroke="#bb9345" stroke-width="5">
+</path>
+<path d="M145 181Q125 200 153 257" fill="none" stroke="#bb9345" stroke-width="4" stroke-linecap="round">
+</path>
+<path d="M185 169Q165 200 193 257" fill="none" stroke="#bb9345" stroke-width="4" stroke-linecap="round">
+</path>
+<path d="M225 157Q205 200 233 257" fill="none" stroke="#bb9345" stroke-width="4" stroke-linecap="round">
+</path>
+<path d="M265 157Q245 200 273 257" fill="none" stroke="#bb9345" stroke-width="4" stroke-linecap="round">
+</path>
+<path d="M305 169Q285 200 313 257" fill="none" stroke="#bb9345" stroke-width="4" stroke-linecap="round">
+</path>
+<path d="M345 181Q325 200 353 257" fill="none" stroke="#bb9345" stroke-width="4" stroke-linecap="round">
+</path>
+</g>
+<text x="23" y="68" font-size="14" fill="#68705f">BIBIGO MANDU</text>
+<text x="23" y="89" font-size="14" fill="#68705f">PRICE INDEX</text>
+<circle cx="415" cy="90" r="35" fill="#edbc38">
+</circle>
+<text x="415" y="96" text-anchor="middle" font-size="18" font-weight="bold">100g</text>
+<text x="288" y="380" font-size="12" fill="#68705f">KOREA = 100 / BIBIGO INDEX</text>
+</svg>

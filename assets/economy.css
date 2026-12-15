@@ -1,0 +1,194 @@
+/* The reading view uses the same blue for mandu and amber for the Big Mac as the ranking. */
+.mast{gap:clamp(30px,4vw,56px)}
+nav{gap:clamp(18px,2.2vw,32px)}
+#country{scroll-margin-top:95px}
+#econ-cover{min-height:193px}
+#econ-cover .cover-copy{width:68%;padding-block:27px}
+#econ-cover .eyebrow{letter-spacing:.01em;font-size:15px;font-weight:700}
+#econ-cover img{width:34%;max-height:95%;right:2.5%;bottom:2.5%;object-position:center}
+#econ-title{font-size:clamp(33px,3.75vw,49px);margin:8px 0 13px}
+#econ-lead{font-size:clamp(16px,1.5vw,19px);font-weight:550;letter-spacing:-.035em;text-wrap:pretty}
+#econ-lead b{font-weight:805}
+#econ-lead b:first-child{color:#193ec1}
+#econ-lead b:last-child{color:#923e13}
+.page-head:has(#econ-countries:not([hidden])){margin:23px 0 15px}
+#econ-countries{gap:6px;flex-wrap:wrap}
+#econ-countries button{display:flex;align-items:center;justify-content:center;gap:8px;padding:7px 15px;border:1px solid #dbe1eb;border-radius:22px;min-height:42px;background:white;font-weight:680;font-size:15px;color:var(--sub)}
+#econ-countries button:hover{background:#eaf0ff}
+#econ-countries button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+#econ-countries .market-flag{width:23px;height:15px}
+#econ-notice{font-size:14px;color:#704214;background:#fff1ca;border-radius:10px;padding:10px 16px;margin-bottom:12px}
+#insight{--amber:#eea32c;--ochre:#97500c;--pale:#fff7e3}
+.read-spread,.lab-layout,.read-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.read-spread{padding:0}
+.read-spread article{padding:26px 32px;display:flex;flex-direction:column}
+.read-spread article+article{border-left:1px solid var(--line)}
+.read-head,.read-foot,.price-line>div,.rate-line,.rate-output,.read-links,.rate-presets,#scenario>div,.weight{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.read-head h2{font-size:22px}
+.read-head span{color:var(--sub);font-size:14px;font-weight:600;white-space:nowrap}
+#read-prices{margin:15px 0}
+.dumpling{--tone:var(--blue);--chart:var(--blue)}
+.sandwich{--tone:var(--ochre);--chart:var(--amber)}
+.price-line+.price-line{margin-top:9px}
+.price-line strong{font-weight:700;font-size:16px}
+.price-line b{color:var(--tone);font-size:19px;font-weight:770}
+.price-line small{display:block;margin-top:5px;font-size:14px}
+.price-line small span{margin-inline:4px}
+.price-line .track{height:14px;background:#eff2f8;border-radius:4px;margin:6px 49px 0 0;position:relative;justify-content:start;gap:8px}
+.track i{height:100%;background:var(--chart);border-radius:4px;flex-shrink:0}
+.track b{font-size:14px;flex-shrink:0;white-space:nowrap;line-height:1;background:#ffffffd9;position:relative}
+.track::before{content:"";border-left:1.5px dashed #192e57;box-shadow:0 0 0 1px #ffffff69;z-index:1;position:absolute;left:var(--home);top:-4px;bottom:-4px}
+.read-intro{font-size:14px;color:var(--sub);margin:12px 0 8px}
+#read-rates{margin:auto 0 15px}
+.rate-line{padding:9px 0;min-height:47px;font-weight:640}
+.rate-line+.rate-line{border-top:1px solid var(--line)}
+.rate-line span{display:flex;align-items:center;gap:9px}
+.rate-line span::before{content:"";background:var(--chart,var(--ink));width:10px;height:10px;border-radius:3px}
+.rate-line strong{margin-left:auto;font-size:19px;font-weight:760}
+.rate-line b{color:var(--tone,var(--sub));width:78px;text-align:right;font-weight:720}
+.rate-line.market b{font-size:14px}
+.takeaway{margin-top:auto;background:var(--mist);border-radius:12px;padding:13px 16px;color:#304263;font-size:16px;line-height:1.56;text-wrap:pretty}
+.takeaway b,.relative b,.relative-note b,.ticket-economy b{color:#2145bf}
+#read-signal{background:var(--pale)}
+#read-signal b{color:#8b4200}
+.read-foot{font-size:13px;color:var(--sub);margin:12px 3px 0}
+.read-foot a,.ticket-economy a{font-weight:680;text-decoration:none}
+.read-foot a:hover,.ticket-economy a:hover{text-decoration:underline}
+#lab,.meaning{margin-top:34px}
+.lab-layout{margin-top:16px;border-radius:18px;background:#172c58;color:white;overflow:hidden}
+.experiment,.relative{padding:26px 32px}
+.experiment{background:#1f396d}
+#rate-label{font-size:15px;color:#d3e0ff;font-weight:650}
+.rate-output{margin:5px 0}
+#rate-result{font-size:26px;font-weight:770;letter-spacing:-.035em}
+#rate-change{font-weight:650;font-size:14px;color:#ffde72}
+#rate-slider{accent-color:#ffda5a;display:block;width:100%;height:36px;padding:0;cursor:pointer;margin:3px 0 9px}
+.rate-presets{gap:7px}
+.rate-presets button{flex:1;background:#274579;color:white;border:1px solid #6081bd;border-radius:9px;padding:7px 1px;min-height:40px;font-size:14px;font-weight:600}
+.rate-presets button:hover{background:#37588d}
+.rate-presets button[aria-pressed=true]{background:#ffe496;border-color:#ffe496;color:var(--ink)}
+#scenario{margin-top:20px}
+#scenario>div{margin:6px 0;color:#e0eaff;font-size:15px}
+#scenario strong{margin-left:auto;color:white;font-size:17px;min-width:75px;text-align:right}
+#scenario span:last-child{width:100px;text-align:right}
+#scenario p{border-top:1px solid #ffffff40;padding-top:10px;margin-top:11px;color:#d4e2ff;font-size:14px}
+#scenario b{color:white}
+.relative{display:flex;flex-direction:column;justify-content:center}
+.relative h3{font-size:22px}
+#weights{margin:19px 0 14px}
+.weight{min-height:44px}
+.weight>span{width:104px;font-weight:650}
+.weight .market-flag{margin-right:8px;width:23px;height:15px}
+.weight div{flex:1;min-width:0}
+.weight i{height:20px;background:#91b9ff;border-radius:4px;display:block}
+.weight+.weight i{background:#ffdc68}
+.weight b{width:64px;color:white;text-align:right;font-size:20px}
+.relative p{font-size:16px;line-height:1.65;color:#dfeaff}
+.relative b{color:#ffdc68}
+.read-columns{gap:42px;margin:21px 0 26px}
+.meaning h3{font-size:19px}
+.meaning p{color:#374763;margin-top:10px;line-height:1.75}
+#theory{border-block:1px solid #d8deea}
+.read-links{justify-content:start;gap:22px;margin-top:19px}
+.read-links a{font-weight:700;text-decoration:none}
+.relative-note,.ticket-economy{padding:14px 16px;background:var(--soft);color:#293e67;font-size:16px;border-radius:10px;margin:15px 0;line-height:1.65}
+.ticket-economy{padding:12px;font-size:14px;margin-bottom:0}
+.ticket-economy a,.ticket-economy p+p{display:block;margin-top:5px}
+@media(max-width:1080px){
+ .mast{gap:22px}
+ nav{gap:16px}
+ nav a{gap:5px;font-size:15px}
+ .edition{font-size:13px}
+ .read-spread article,.experiment,.relative{padding:22px}
+ .read-head h2,.relative h3{font-size:20px}
+ .read-head span{font-size:13px}
+ .takeaway{font-size:15px;padding:11px 13px}
+ .rate-presets button{font-size:13px}
+ #econ-cover .cover-copy{width:66%}
+ #econ-countries button{padding-inline:11px;font-size:14px}
+}
+@media(max-width:900px){
+ .mast,nav{gap:0}
+ .read-spread article,.experiment,.relative{padding:19px}
+ #econ-cover{min-height:166px}
+ #econ-cover .eyebrow{font-size:13px}
+ #econ-cover .cover-copy{padding-block:20px}
+ #econ-title{font-size:32px}
+ #econ-lead{font-size:16px}
+ #econ-countries{gap:5px}
+ #econ-countries .market-flag{width:20px;height:14px}
+ .page-head:has(#econ-countries:not([hidden])){flex-wrap:wrap;gap:12px 5px}
+ .page-head:has(#econ-countries:not([hidden])) .seg button{padding-inline:12px}
+ #econ-countries button{padding-inline:9px;gap:6px}
+ .read-columns{gap:25px}
+ .read-head h2{font-size:19px}
+ .rate-line span{gap:6px}
+ .rate-line b{width:60px;font-size:15px}
+ .rate-line strong{font-size:17px}
+ .rate-line{font-size:15px}
+ .rate-output{flex-wrap:wrap;gap:4px}
+ #rate-result{font-size:22px}
+ #rate-change{font-size:13px}
+}
+@media(max-width:780px){
+ .read-spread,.lab-layout,.read-columns{grid-template-columns:1fr}
+ .read-spread article+article{border:0;border-top:1px solid var(--line)}
+ .read-head h2{font-size:20px}
+ .relative h3{font-size:20px}
+ .read-columns{margin:15px 0 18px}
+ .read-links{font-size:14px;gap:16px}
+ #econ-cover .cover-copy{width:65%}
+ .rate-presets button{font-size:14px}
+}
+@media(max-width:680px){
+ nav a{font-size:14px}
+ #econ-cover{min-height:153px;margin-top:15px}
+ #econ-cover .cover-copy{width:100%;padding:0;grid-template-rows:1fr auto}
+ #econ-cover img{width:43%;max-height:91px;right:1%;bottom:auto;top:6px}
+ #econ-cover .eyebrow{display:none}
+ #econ-title{font-size:clamp(24px,6.6vw,31px);margin:16px 0 16px 5%;line-height:1.16;min-height:66px;align-content:center}
+ #econ-lead{background:#ffe89b;padding:9px 5%;font-size:15px;line-height:1.5}
+ .page-head:has(#econ-countries:not([hidden])){display:grid;grid-template-columns:1fr;margin:13px 0 10px;gap:8px}
+ .page-head:has(#econ-countries:not([hidden])) .seg{grid-row:1}
+ .page-head:has(#econ-countries:not([hidden])) .seg button{flex:1;font-size:14px}
+ #econ-countries{flex-wrap:nowrap;overflow-x:auto;padding:3px 0;scrollbar-width:thin;scroll-snap-type:x proximity}
+ #econ-countries button{font-size:14px;white-space:nowrap;gap:5px;min-height:39px;flex:1;scroll-snap-align:start}
+ #econ-countries .market-flag{width:18px;height:12px}
+ .read-spread article,.experiment,.relative{padding:18px 16px}
+ .read-head h2,.relative h3{font-size:18px}
+ .read-head span{font-size:12px}
+ .read-spread{padding:0}
+ .read-head{gap:4px}
+ .price-line b,.rate-line strong{font-size:17px}
+ .price-line .track b{font-size:13px}
+ .price-line strong{font-size:15px}
+ .price-line small,.read-intro{font-size:13px}
+ .price-line .track{height:12px;margin-top:4px}
+ .takeaway,.meaning p,.relative p,.relative-note{font-size:15px}
+ .read-foot{flex-wrap:wrap;gap:6px;margin:10px 1px 0;font-size:12px}
+ .read-foot a{font-size:14px;padding:5px 0}
+ #lab,.meaning{margin-top:21px}
+ .lab-layout{margin-top:12px;border-radius:15px}
+ .rate-presets button{font-size:12px;min-height:42px}
+ .weight>span{width:94px;font-size:15px}
+ .weight b{width:50px;font-size:17px}
+ .weight i{height:15px}
+ .meaning h3{font-size:17px}
+ .read-links{flex-wrap:wrap;gap:10px 14px}
+ .rate-output{margin-top:7px}
+ #theory summary{font-size:15px}
+}
+@media(max-width:380px){
+ nav a{font-size:12.5px}
+ #econ-countries button{font-size:13px;padding-inline:7px}
+ #econ-title{font-size:23px}
+ #econ-lead{font-size:14px}
+ .read-head h2{font-size:17px}
+ .rate-line span::before{display:none}
+ .rate-line{gap:5px;font-size:14px}
+ .rate-line strong{font-size:16px}
+ .rate-line b{width:53px;font-size:14px}
+ .takeaway{font-size:14px}
+ .rate-presets button{padding:5px 6px}
+}
+@media(max-width:345px){nav a{font-size:12px}#econ-countries .market-flag{display:none}}
